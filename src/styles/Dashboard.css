@@ -114,6 +114,27 @@ h3 {
   border: 1px solid #fcd34d;
 }
 
+.controls{
+   display: flex;
+  gap: 12px;
+  margin: 0 32px 24px;
+  padding: 20px;
+  background: white;
+  border-radius: 8px;
+  border: 1px solid #fcd34d;
+}
+.controls input{
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid #fcd34d;
+  border-radius: 6px;
+  font-family: "Poppins", sans-serif;
+  outline: none;
+}
+.controls select{
+  border: 1px solid #fcd34d;
+  border-radius: 6px;
+}
 .book-form input {
   flex: 1;
   padding: 10px 12px;
