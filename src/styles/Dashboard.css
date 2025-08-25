@@ -1,0 +1,281 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+/* Complete rewrite with simple warm yellow-brown theme */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: #fffbeb;
+  margin: 0;
+  padding: 20px;
+  color: #92400e;
+}
+
+.dashboard-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(146, 64, 14, 0.1);
+  overflow: hidden;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 32px;
+  background: #fef3c7;
+  border-bottom: 1px solid #fcd34d;
+}
+
+h2 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 600;
+  color: #92400e;
+}
+
+h3 {
+  margin: 24px 32px 16px;
+  font-size: 18px;
+  font-weight: 500;
+  color: #a16207;
+}
+
+.link-btn {
+  background: #d97706;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.link-btn:hover {
+  background: #b45309;
+}
+
+.stats {
+  display: flex;
+  gap: 16px;
+  margin: 0 32px 24px;
+  padding: 20px;
+  background: #f5b246ff;
+  border-radius: 8px;
+}
+
+.stats span {
+  flex: 1;
+  text-align: center;
+  font-weight: 500;
+  color: #92400e;
+  padding: 12px;
+  background: white;
+  border-radius: 6px;
+}
+
+.filters {
+  display: flex;
+  gap: 12px;
+  margin: 0 32px 24px;
+  padding: 20px;
+  background: #fffbeb;
+  border-radius: 8px;
+  border: 1px solid #fcd34d;
+}
+
+.filters input,
+.filters select {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid #fcd34d;
+  border-radius: 6px;
+  font-family: "Poppins", sans-serif;
+  outline: none;
+}
+
+.filters input:focus,
+.filters select:focus {
+  border-color: #d97706;
+}
+
+.book-form {
+  display: flex;
+  gap: 12px;
+  margin: 0 32px 24px;
+  padding: 20px;
+  background: white;
+  border-radius: 8px;
+  border: 1px solid #fcd34d;
+}
+
+.book-form input {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid #fcd34d;
+  border-radius: 6px;
+  font-family: "Poppins", sans-serif;
+  outline: none;
+}
+
+.book-form input:focus {
+  border-color: #d97706;
+}
+
+.book-form button {
+  background: #d97706;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  font-family: "Poppins", sans-serif;
+}
+
+.book-form button:hover {
+  background: #b45309;
+}
+
+.book-list {
+  list-style: none;
+  padding: 0 32px 32px;
+  margin: 0;
+}
+
+.book-list li {
+  background: white;
+  margin: 0 0 12px 0;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #fcd34d;
+}
+
+.book-line {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.book-line strong {
+  font-size: 16px;
+  font-weight: 500;
+  color: #92400e;
+}
+
+.row-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.book-list button {
+  background: #f59e0b;
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 14px;
+  font-family: "Poppins", sans-serif;
+}
+
+.book-list button:hover {
+  background: #d97706;
+}
+
+.tag {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 500;
+  margin: 0 4px;
+}
+
+.tag.available {
+  background: #d97706;
+  color: white;
+}
+
+.tag.borrowed {
+  background: #92400e;
+  color: white;
+}
+
+.tag.pill {
+  background: #fcd34d;
+  color: #92400e;
+}
+
+.secondary {
+  background: #fcd34d !important;
+  color: #92400e !important;
+}
+
+.danger {
+  background: #dc2626 !important;
+  color: white !important;
+}
+
+.history-section {
+  margin: 24px 32px 0;
+  padding: 20px;
+  background: #fef3c7;
+  border-radius: 8px;
+}
+
+.history-section button {
+  background: #d97706;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  margin-bottom: 16px;
+  font-family: "Poppins", sans-serif;
+}
+
+.history-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.history-list li {
+  background: white;
+  margin: 8px 0;
+  padding: 16px;
+  border-radius: 6px;
+  border-left: 3px solid #d97706;
+}
+
+@media (max-width: 768px) {
+  body {
+    padding: 10px;
+  }
+  .topbar,
+  .filters,
+  .book-form,
+  .book-list,
+  .history-section {
+    margin-left: 16px;
+    margin-right: 16px;
+  }
+  .book-form,
+  .filters {
+    flex-direction: column;
+  }
+  .book-line {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+}

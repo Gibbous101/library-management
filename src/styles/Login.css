@@ -1,0 +1,88 @@
+/* New simple login styles with warm yellow-brown theme */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #fffbeb;
+  font-family: "Poppins", sans-serif;
+}
+/* Switch between Login <-> Signup */
+.switch-text {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #555;
+  text-align: center;
+}
+
+.switch-text span {
+  color: #4a90e2;       /* nice blue for links */
+  font-weight: 600;
+  cursor: pointer;
+  transition: color 0.2s ease-in-out;
+}
+
+.switch-text span:hover {
+  color: #1c6dd0;       /* darker blue on hover */
+  text-decoration: underline;
+}
+/* Combined title and form into single login box */
+.login-box {
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(146, 64, 14, 0.1);
+  border: 1px solid #fcd34d;
+  text-align: center;
+  width: 320px;
+}
+
+.login-title {
+  color: #92400e;
+  font-size: 24px;
+  font-weight: 600;
+  margin: 0 0 32px 0;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.login-form input {
+  margin-bottom: 16px;
+  padding: 12px;
+  border: 1px solid #fcd34d;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+  font-family: "Poppins", sans-serif;
+}
+
+.login-form input:focus {
+  border-color: #d97706;
+}
+
+.login-form button {
+  background: #d97706;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  font-family: "Poppins", sans-serif;
+  transition: background 0.2s;
+}
+
+.login-form button:hover {
+  background: #b45309;
+}
+
+.error-text {
+  color: #dc2626;
+  font-size: 13px;
+  margin-bottom: 12px;
+  text-align: center;
+}
